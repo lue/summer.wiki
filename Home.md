@@ -12,6 +12,7 @@
 
 * Looking at current and upcoming extragalactic observatories and their capabilities: angular resolution, depth, wavelength. Some comparison charts between hst, jwst, wfirst, alma, sdss, pan-stars, nicer, elt, Magellan etc. Smaller surveys like dragonfly etc
 
-* General theory behind large scale structure. Spherical collapse model, Press-Schecter mass function (excursion set formalism). Gaussian random fields and power spectrum. Bias. http://adsabs.harvard.edu/abs/1986ApJ...304...15B 
+* General theory behind large scale structure. Spherical collapse model, Press-Schecter mass function (excursion set formalism). Gaussian random fields and power spectrum. Bias. Analytical theory: http://adsabs.harvard.edu/abs/1986ApJ...304...15B 
+Some introduction: https://www.youtube.com/watch?v=x24ejgJ4WO0
 
 * Understanding the epoch of recombination. Boltzmann codes. http://www.ast.cam.ac.uk/~pettini/Introduction%20to%20Cosmology/Lecture09.pdf http://atlas.physics.arizona.edu/~kjohns/downloads/lsst/Ryden_IntroCosmo.pdf
