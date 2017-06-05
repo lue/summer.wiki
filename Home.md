@@ -23,7 +23,8 @@
 - [ ] look for a dependency from recent mergers.
  
 ## Educational projects:
-### Photometric redshifts code. Template fitting, IGM absorption. Maybe this project can grow into something more interesting.
+### Photometric redshifts code. 
+Template fitting, IGM absorption. Maybe this project can grow into something more interesting.
 - [ ] repeat EAZY results,
 - [ ] plot L/z PDF functions.
 
