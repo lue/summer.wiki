@@ -3,6 +3,9 @@
 ## Projects with scientific goals
 
 * Finishing up the paper.
+- [ ] Rewrite introduction,
+- [ ] Fix citations,
+- [ ] 123
 * 3d neutron star code. 
 * Looking for the pairs in other deep fields.
 * QSO pairs ([observations](https://arxiv.org/ftp/arxiv/papers/1705/1705.08662.pdf)). It will require to use https://www.cosmosim.org/ and https://www.cosmosim.org/cms/simulations/bigmdpl/ in particular.
