@@ -42,6 +42,7 @@ Other lectures: https://arxiv.org/pdf/1312.5490.pdf
 - [ ] Power spectrum
 - [ ] Random Gaussian field
 
+https://www.youtube.com/watch?v=l0V-GeE9WHU
 
 
 ### Ionization state of the Universe
