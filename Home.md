@@ -35,5 +35,14 @@ Looking at current and upcoming extragalactic observatories and their capabiliti
 General theory behind large scale structure. Spherical collapse model, Press-Schecter mass function (excursion set formalism). Gaussian random fields and power spectrum. Bias. Analytical theory: http://adsabs.harvard.edu/abs/1986ApJ...304...15B 
 Some introduction: https://www.youtube.com/watch?v=x24ejgJ4WO0
 
+Lectures: https://www.youtube.com/watch?v=aK8dslFZedk
+Other lectures: https://arxiv.org/pdf/1312.5490.pdf
+
+- [ ] Fourier space
+- [ ] Power spectrum
+- [ ] Random Gaussian field
+
+
+
 ### Ionization state of the Universe
 Understanding the epoch of recombination. Boltzmann codes. http://www.ast.cam.ac.uk/~pettini/Introduction%20to%20Cosmology/Lecture09.pdf http://atlas.physics.arizona.edu/~kjohns/downloads/lsst/Ryden_IntroCosmo.pdf
