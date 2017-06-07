@@ -38,6 +38,8 @@ Some introduction: https://www.youtube.com/watch?v=x24ejgJ4WO0
 Lectures: https://www.youtube.com/watch?v=aK8dslFZedk
 Other lectures: https://arxiv.org/pdf/1312.5490.pdf
 
+Good lectures: https://www.youtube.com/playlist?list=PLTn74Qx5mPsQLIsjOGzwuQwY6_7Hp6KVA
+
 - [ ] Fourier space
 - [ ] Power spectrum
 - [ ] Random Gaussian field
