@@ -47,3 +47,14 @@ https://www.youtube.com/watch?v=l0V-GeE9WHU
 
 ### Ionization state of the Universe
 Understanding the epoch of recombination. Boltzmann codes. http://www.ast.cam.ac.uk/~pettini/Introduction%20to%20Cosmology/Lecture09.pdf http://atlas.physics.arizona.edu/~kjohns/downloads/lsst/Ryden_IntroCosmo.pdf
+
+
+
+### Programming tools
+GIT
+
+Python
+* Matplotlib
+* NumPy
+
+[[Details...|Technical things]]
