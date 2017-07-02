@@ -16,12 +16,7 @@
 ### Looking for the pairs in other deep fields.
 - [ ] proper M_UV criteria for all fields
 
-### QSO pairs 
-([observations](https://arxiv.org/ftp/arxiv/papers/1705/1705.08662.pdf)). It will require to use https://www.cosmosim.org/ and https://www.cosmosim.org/cms/simulations/bigmdpl/ in particular.
-- [ ] understand the observable volume,
-- [ ] get the Luminosity functions around the most massive halos from simulations,
-- [ ] look for a dependency from recent mergers.
- 
+
 ## Educational projects:
 ### Photometric redshifts code. 
 Template fitting, IGM absorption. Maybe this project can grow into something more interesting.
@@ -60,3 +55,12 @@ Python
 * NumPy
 
 [[Details...|Technical things]]
+
+
+## Canceled projects
+
+### QSO pairs 
+([observations](https://arxiv.org/ftp/arxiv/papers/1705/1705.08662.pdf)). It will require to use https://www.cosmosim.org/ and https://www.cosmosim.org/cms/simulations/bigmdpl/ in particular.
+- [ ] understand the observable volume,
+- [ ] get the Luminosity functions around the most massive halos from simulations,
+- [ ] look for a dependency from recent mergers.
